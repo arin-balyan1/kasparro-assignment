@@ -1,0 +1,122 @@
+[
+    {
+        "id": "content-relevance",
+        "name": "Content Relevance",
+        "description": "Analyzes how well your content matches user intent for target keywords.",
+        "score": 85,
+        "status": "pass",
+        "insights": [
+            "Top 10 pages align with search intent.",
+            "Semantic density is optimal."
+        ],
+        "issues": [],
+        "recommendations": [
+            "Expand content clusters for 'AI SEO'."
+        ]
+    },
+    {
+        "id": "technical-health",
+        "name": "Technical Health",
+        "description": "Checks for technical issues that might hinder crawling or indexing.",
+        "score": 62,
+        "status": "warning",
+        "insights": [
+            "Core Web Vitals are within green range."
+        ],
+        "issues": [
+            {
+                "id": "slow-lcp",
+                "severity": "warning",
+                "title": "Slow LCP on mobile",
+                "description": "Largest Contentful Paint exceeds 2.5s on 30% of pages."
+            }
+        ],
+        "recommendations": [
+            "Optimize images and defer offscreen images."
+        ]
+    },
+    {
+        "id": "eeat-signals",
+        "name": "E-E-A-T Signals",
+        "description": "Evaluates Experience, Expertise, Authoritativeness, and Trustworthiness.",
+        "score": 92,
+        "status": "pass",
+        "insights": [
+            "Author bios are clearly visible and structured.",
+            "About page has strong trust signals."
+        ],
+        "issues": [],
+        "recommendations": []
+    },
+    {
+        "id": "schema-markup",
+        "name": "Schema Markup",
+        "description": "Validates structured data to help search engines understand content.",
+        "score": 45,
+        "status": "critical",
+        "insights": [],
+        "issues": [
+            {
+                "id": "missing-faq",
+                "severity": "critical",
+                "title": "Missing FAQ Schema",
+                "description": "FAQ pages detected but no FAQPage schema found."
+            },
+            {
+                "id": "invalid-product",
+                "severity": "warning",
+                "title": "Invalid Product Schema",
+                "description": "Missing 'offers' field in Product schema."
+            }
+        ],
+        "recommendations": [
+            "Implement FAQPage schema on all support pages.",
+            "Fix validation errors in Product schema."
+        ]
+    },
+    {
+        "id": "internal-linking",
+        "name": "Internal Linking",
+        "description": "Analyzes the internal link structure for depth and orphan pages.",
+        "score": 78,
+        "status": "pass",
+        "insights": [
+            "Good crawl depth for main categories."
+        ],
+        "issues": [
+            {
+                "id": "orphan-pages",
+                "severity": "info",
+                "title": "Orphan Pages Detected",
+                "description": "5 blog posts have no internal links pointing to them."
+            }
+        ],
+        "recommendations": [
+            "Link to new blog posts from related high-authority pages."
+        ]
+    },
+    {
+        "id": "user-experience",
+        "name": "User Experience",
+        "description": "Assesses page experience signals.",
+        "score": 88,
+        "status": "pass",
+        "insights": [
+            "Mobile usability is excellent."
+        ],
+        "issues": [],
+        "recommendations": []
+    },
+    {
+        "id": "keyword-cannibalization",
+        "name": "Keyword Cannibalization",
+        "description": "Identifies pages competing for the same keywords.",
+        "score": 100,
+        "status": "pass",
+        "insights": [
+            "No significant cannibalization detected."
+        ],
+        "issues": [],
+        "recommendations": []
+    }
+]

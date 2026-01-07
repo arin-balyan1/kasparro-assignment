@@ -1,0 +1,20 @@
+[
+    {
+        "id": "brand-1",
+        "name": "Acme Corp",
+        "domain": "acme.com",
+        "logoUrl": "https://avatar.vercel.sh/acme"
+    },
+    {
+        "id": "brand-2",
+        "name": "Globex",
+        "domain": "globex.io",
+        "logoUrl": "https://avatar.vercel.sh/globex"
+    },
+    {
+        "id": "brand-3",
+        "name": "Soylent",
+        "domain": "soylent.net",
+        "logoUrl": "https://avatar.vercel.sh/soylent"
+    }
+]
