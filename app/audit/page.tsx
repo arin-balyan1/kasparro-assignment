@@ -10,7 +10,7 @@ export default function AuditPage() {
         The audit shell has pt-16 which accounts for a fixed navbar.
         Let's include the Navbar for navigation continuity.
       */}
-            <Navbar />
+            <Navbar hideActions={true} />
             <AuditShell />
         </div>
     );

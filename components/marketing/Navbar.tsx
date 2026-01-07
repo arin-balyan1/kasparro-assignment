@@ -3,7 +3,11 @@ import { Button } from "@/components/ui/button";
 import { Sparkles } from "lucide-react";
 import { ModeToggle } from "@/components/mode-toggle";
 
-export function Navbar() {
+interface NavbarProps {
+    hideActions?: boolean;
+}
+
+export function Navbar({ hideActions }: NavbarProps) {
     return (
         <header className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b">
             <div className="container mx-auto px-4 h-16 flex items-center justify-between">
@@ -27,14 +31,18 @@ export function Navbar() {
                 </nav>
 
                 <div className="flex items-center gap-4">
-                    <Link href="/dashboard" className="text-sm font-medium hover:text-primary hidden sm:block">
-                        Sign In
-                    </Link>
-                    <Link href="/dashboard">
-                        <Button size="sm" className="font-semibold">
-                            Run Audit
-                        </Button>
-                    </Link>
+                    {!hideActions && (
+                        <>
+                            <Link href="/dashboard" className="text-sm font-medium hover:text-primary hidden sm:block">
+                                Sign In
+                            </Link>
+                            <Link href="/dashboard">
+                                <Button size="sm" className="font-semibold">
+                                    Run Audit
+                                </Button>
+                            </Link>
+                        </>
+                    )}
                     <ModeToggle />
                 </div>
             </div>
