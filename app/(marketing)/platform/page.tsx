@@ -94,17 +94,17 @@ export default function PlatformPage() {
                 <div className="container mx-auto px-4 text-center">
                     <h2 className="text-3xl font-bold mb-8">Why typical SEO tools fail today</h2>
                     <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto text-left">
-                        <div className="p-6 border border-white/20 rounded-xl">
-                            <h3 className="font-bold text-xl mb-3 text-white">Keyword vs Context</h3>
-                            <p className="text-white/70">Legacy tools count keywords. Kasparro analyzes semantic context and entity relationships just like a transformer model.</p>
+                        <div className="p-6 border border-background/20 rounded-xl">
+                            <h3 className="font-bold text-xl mb-3 text-background">Keyword vs Context</h3>
+                            <p className="text-background/70">Legacy tools count keywords. Kasparro analyzes semantic context and entity relationships just like a transformer model.</p>
                         </div>
-                        <div className="p-6 border border-white/20 rounded-xl">
-                            <h3 className="font-bold text-xl mb-3 text-white">Links vs Trust</h3>
-                            <p className="text-white/70">Links can be bought. Trust must be earned. We measure E-E-A-T signals that LLMs prioritize for factual accuracy.</p>
+                        <div className="p-6 border border-background/20 rounded-xl">
+                            <h3 className="font-bold text-xl mb-3 text-background">Links vs Trust</h3>
+                            <p className="text-background/70">Links can be bought. Trust must be earned. We measure E-E-A-T signals that LLMs prioritize for factual accuracy.</p>
                         </div>
-                        <div className="p-6 border border-white/20 rounded-xl">
-                            <h3 className="font-bold text-xl mb-3 text-white">Clicks vs Answers</h3>
-                            <p className="text-white/70">Optimization used to be about getting the click. Now it's about being the answer. Kasparro optimizes for citation.</p>
+                        <div className="p-6 border border-background/20 rounded-xl">
+                            <h3 className="font-bold text-xl mb-3 text-background">Clicks vs Answers</h3>
+                            <p className="text-background/70">Optimization used to be about getting the click. Now it's about being the answer. Kasparro optimizes for citation.</p>
                         </div>
                     </div>
                 </div>
