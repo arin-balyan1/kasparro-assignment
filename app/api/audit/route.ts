@@ -1,0 +1,9 @@
+import { NextResponse } from 'next/server';
+import { auditModules } from '@/lib/audit-data';
+
+export async function GET() {
+    // Simulate network delay
+    await new Promise((resolve) => setTimeout(resolve, 500));
+
+    return NextResponse.json(auditModules);
+}

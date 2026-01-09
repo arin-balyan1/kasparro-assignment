@@ -2,7 +2,8 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowLeft, BarChart3, Clock, Globe, ShieldCheck, ChevronDown, PlusCircle } from "lucide-react";
+import { ArrowLeft, BarChart3, Clock, Globe, ShieldCheck, ChevronDown } from "lucide-react";
+import { AddBrandForm } from "@/components/dashboard/AddBrandForm";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -20,7 +21,6 @@ export default function DashboardPage() {
                                 {selectedBrand}
                                 <ChevronDown className="w-5 h-5 text-muted-foreground" />
                             </button>
-                            {/* Mocked Dropdown */}
                             <div className="absolute top-full left-0 mt-2 w-56 bg-card border rounded-lg shadow-lg p-1 hidden group-hover:block z-10">
                                 <button
                                     onClick={() => setSelectedBrand("Acme Corp")}
@@ -35,10 +35,7 @@ export default function DashboardPage() {
                                     Stark Industries
                                 </button>
                                 <div className="h-px bg-border my-1" />
-                                <button className="w-full text-left px-3 py-2 text-sm rounded-md hover:bg-muted text-primary flex items-center gap-2">
-                                    <PlusCircle className="w-4 h-4" />
-                                    Add Brand
-                                </button>
+                                <AddBrandForm />
                             </div>
                         </div>
                         <span className="text-muted-foreground hidden md:inline">|</span>
